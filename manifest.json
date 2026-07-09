@@ -2,7 +2,7 @@
   "name": "Skill Check - Repair Protocol",
   "short_name": "SkillCheck",
   "description": "Game skill check bertahap makin cepat",
-  "start_url": "./skill-check-game.html",
+  "start_url": "./index.html",
   "display": "fullscreen",
   "orientation": "portrait",
   "background_color": "#14110d",
